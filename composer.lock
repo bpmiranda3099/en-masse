@@ -269,16 +269,16 @@
         },
         {
             "name": "phpoffice/phpspreadsheet",
-            "version": "2.1.16",
+            "version": "2.1.19",
             "source": {
                 "type": "git",
                 "url": "https://github.com/PHPOffice/PhpSpreadsheet.git",
-                "reference": "c91ff54b743e3f70f880e7145a9821474cd82f16"
+                "reference": "eb2ad61ccffa21bdc77481c69403f2bed5b13e5b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/PHPOffice/PhpSpreadsheet/zipball/c91ff54b743e3f70f880e7145a9821474cd82f16",
-                "reference": "c91ff54b743e3f70f880e7145a9821474cd82f16",
+                "url": "https://api.github.com/repos/PHPOffice/PhpSpreadsheet/zipball/eb2ad61ccffa21bdc77481c69403f2bed5b13e5b",
+                "reference": "eb2ad61ccffa21bdc77481c69403f2bed5b13e5b",
                 "shasum": ""
             },
             "require": {
@@ -370,9 +370,9 @@
             ],
             "support": {
                 "issues": "https://github.com/PHPOffice/PhpSpreadsheet/issues",
-                "source": "https://github.com/PHPOffice/PhpSpreadsheet/tree/2.1.16"
+                "source": "https://github.com/PHPOffice/PhpSpreadsheet/tree/2.1.19"
             },
-            "time": "2026-04-19T05:39:40+00:00"
+            "time": "2026-09-17T04:09:27+00:00"
         },
         {
             "name": "psr/simple-cache",
